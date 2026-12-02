@@ -73,6 +73,9 @@ class ThemeController
         if (isset($_POST['surface_color'])) {
             $theme['colors']['surface'] = trim($_POST['surface_color']);
         }
+        if (isset($_POST['nhs_blue_color'])) {
+            $theme['colors']['nhs_blue'] = trim($_POST['nhs_blue_color']);
+        }
 
         // 4. Typography / Fonts
         if (isset($_POST['font_family'])) {

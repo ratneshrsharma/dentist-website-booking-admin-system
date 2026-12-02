@@ -58,12 +58,19 @@
 }
 
 .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 6px 14px;
+  border-radius: @radius-full;
+  background-color: var(--nhs-blue-soft, rgba(0, 94, 184, 0.09));
+  border: 1px solid var(--nhs-blue-border, rgba(0, 94, 184, 0.24));
   font-family: @font-headline;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: @primary;
+  color: var(--nhs-blue, @nhs-blue);
 }
 
 .headline {

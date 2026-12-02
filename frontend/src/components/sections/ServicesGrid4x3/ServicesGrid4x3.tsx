@@ -54,11 +54,17 @@ export const ServicesGrid4x3: React.FC<ServicesGrid4x3Props> = ({
 
                   {service.badge_tags && service.badge_tags.length > 0 && (
                     <div className={styles.tagGroup}>
-                      {service.badge_tags.map((tag, tIdx) => (
-                        <span key={tIdx} className={styles.tag}>
-                          {tag}
-                        </span>
-                      ))}
+                      {service.badge_tags.map((tag, tIdx) => {
+                        const isNhs = tag.toLowerCase().includes('nhs');
+                        return (
+                          <span
+                            key={tIdx}
+                            className={`${styles.tag} ${isNhs ? styles.tagNhs : ''}`}
+                          >
+                            {tag}
+                          </span>
+                        );
+                      })}
                     </div>
                   )}
 

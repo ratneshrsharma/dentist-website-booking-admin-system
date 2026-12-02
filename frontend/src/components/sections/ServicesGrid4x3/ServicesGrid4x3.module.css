@@ -133,6 +133,11 @@
   border-radius: 0.25rem;
   text-transform: capitalize;
 }
+.tagNhs {
+  background-color: var(--nhs-blue-soft, rgba(0, 94, 184, 0.09));
+  color: var(--nhs-blue, #005eb8);
+  border: 1px solid var(--nhs-blue-border, rgba(0, 94, 184, 0.22));
+}
 .cardTitle {
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   font-size: 19px;

@@ -27,7 +27,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       setTheme(themeData);
       setNavigation(navData);
 
-      // Dynamically apply primary color variable to root if customized
+      // Dynamically apply primary, secondary & NHS blue variables to root if customized
       if (typeof window !== 'undefined' && themeData.colors) {
         const root = document.documentElement;
         if (themeData.colors.primary) {
@@ -35,6 +35,16 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         }
         if (themeData.colors.secondary) {
           root.style.setProperty('--secondary-color', themeData.colors.secondary);
+        }
+        const nhsHex = themeData.colors.nhs_blue || '#005eb8';
+        root.style.setProperty('--nhs-blue', nhsHex);
+        const cleanHex = nhsHex.replace('#', '');
+        if (/^[0-9a-fA-F]{6}$/.test(cleanHex)) {
+          const r = parseInt(cleanHex.slice(0, 2), 16);
+          const g = parseInt(cleanHex.slice(2, 4), 16);
+          const b = parseInt(cleanHex.slice(4, 6), 16);
+          root.style.setProperty('--nhs-blue-soft', `rgba(${r}, ${g}, ${b}, 0.09)`);
+          root.style.setProperty('--nhs-blue-border', `rgba(${r}, ${g}, ${b}, 0.24)`);
         }
       }
     } catch (error) {

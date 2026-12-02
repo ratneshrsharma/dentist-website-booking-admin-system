@@ -127,7 +127,7 @@ export const Footer: React.FC = () => {
 
             <div className={styles.badgeRow}>
               <span className={styles.cqcBadge}>CQC Compliant</span>
-              <span className={styles.cqcBadge}>NHS Registered</span>
+              <span className={`${styles.cqcBadge} ${styles.nhsBadge}`}>NHS Registered</span>
             </div>
           </div>
         </div>

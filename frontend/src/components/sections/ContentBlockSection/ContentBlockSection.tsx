@@ -91,7 +91,7 @@ export const ContentBlockSection: React.FC<ContentBlockSectionProps> = ({ sectio
           <div className={styles.actionBarWrapper}>
             <div className={styles.actionBarContent}>
               {section.eyebrow && (
-                <div className={styles.actionBarEyebrow}>
+                <div className={`${styles.actionBarEyebrow} ${section.eyebrow.toLowerCase().includes('nhs') ? styles.actionBarEyebrowNhs : ''}`}>
                   <span className="material-symbols-outlined" style={{ fontSize: 16 }}>verified</span>
                   <span dangerouslySetInnerHTML={{ __html: section.eyebrow }} />
                 </div>

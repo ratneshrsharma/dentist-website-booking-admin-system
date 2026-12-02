@@ -164,6 +164,16 @@ $canManageSystem = Auth::can('settings') || Auth::can('users');
                                 <input type="text" name="surface_color" id="surfColorInput" class="form-control font-monospace" value="<?= htmlspecialchars($colors['surface'] ?? '#f2fcf5') ?>" oninput="document.getElementById('surfColorPicker').value = this.value">
                             </div>
                         </div>
+
+                        <!-- NHS Blue Accent Color -->
+                        <div class="col-md-3">
+                            <label class="form-label fw-semibold">NHS Blue Accent (Badges &amp; Pills)</label>
+                            <div class="d-flex align-items-center gap-2">
+                                <input type="color" class="form-control form-control-color" id="nhsColorPicker" value="<?= htmlspecialchars($colors['nhs_blue'] ?? '#005eb8') ?>" onchange="document.getElementById('nhsColorInput').value = this.value">
+                                <input type="text" name="nhs_blue_color" id="nhsColorInput" class="form-control font-monospace" value="<?= htmlspecialchars($colors['nhs_blue'] ?? '#005eb8') ?>" oninput="document.getElementById('nhsColorPicker').value = this.value">
+                            </div>
+                            <div class="form-text small">Subtle NHS accent for care badges &amp; charter pills.</div>
+                        </div>
                     </div>
 
                     <h6 class="fw-bold text-secondary mb-3">Typography & Fonts</h6>

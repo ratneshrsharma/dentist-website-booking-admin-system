@@ -217,6 +217,11 @@
   background-color: rgba(13, 99, 27, 0.1);
   color: #0d631b;
 }
+.nhsBadge {
+  background-color: var(--nhs-blue-soft, rgba(0, 94, 184, 0.09));
+  color: var(--nhs-blue, #005eb8);
+  border: 1px solid var(--nhs-blue-border, rgba(0, 94, 184, 0.22));
+}
 .bottomBar {
   padding-top: 1.5rem;
   border-top: 1px solid #E5EFE7;
